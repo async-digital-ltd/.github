@@ -1,6 +1,6 @@
 # Async Digital Ltd
 
-**Async Digital Ltd reviews websites and apps against the Welsh Language Standards, and builds bilingual websites, apps, and MCP apps for AI assistants, for organisations that serve the public in Wales. Its director, Rob Nash, is accountable for every project and signs off before anything ships.**
+**Async Digital Ltd is a software company based in Cardiff. It makes its own apps and tools. Its director, Rob Nash, is accountable for every project and signs off before anything ships.**
 
 ## The work
 
